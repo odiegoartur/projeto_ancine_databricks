@@ -12,8 +12,7 @@ Dados públicos de bilheteria da Ancine:
 ## Camada Silver
 ### Decisões de qualidade e descobertas
 - campos vazios do CSV chegaram como NULL, não como string vazia;
-- 99,4% das obras brasileiras não têm titulo_brasil, e por isso ele foi preenchido com o original;
-- pais_obra = BRASIL quer dizer "tem empresa brasileira na produção"
+- na ausência do título brasileiro (titulo_brasil), foi usado o título original (titulo_original) como melhor aproximação. Isso afetou cerca de 13,1% dos registros. A regra se apoia no próprio dado: entre os registros que já tinham título brasileiro, cerca de 15% repetiam o título original.
 ## Camada Gold
 ## Tecnologias
 ## Como executar
